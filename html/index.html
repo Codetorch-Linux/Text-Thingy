@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light">
+    <title>Text Scrambler</title>
+    <style>
+        html { background: #ffffff; }
+        body { font-family: sans-serif; max-width: 600px; margin: 2rem auto; padding: 1rem; background: #ffffff; color: #000000; }
+        textarea, input { width: 100%; margin-bottom: 1rem; padding: 0.5rem; box-sizing: border-box; }
+        textarea { height: 100px; resize: vertical; }
+        button { padding: 0.5rem 1rem; cursor: pointer; margin-right: 0.5rem; }
+        .error { color: red; font-size: 0.9rem; margin-bottom: 1rem; }
+    </style>
+</head>
+<body>
+
+    <h2>Secret Text Scrambler</h2>
+    
+    <label>Secret Key (Password):</label>
+    <input type="text" id="keyInput" value="default-nook-key">
+
+    <label>Message or Code (Max 1500 chars):</label>
+    <textarea id="textInput" placeholder="Type a message to scramble, or paste a code to unscramble..."></textarea>
+
+    <div>
+        <button id="scrambleBtn">Scramble Message</button>
+        <button id="unscrambleBtn">Unscramble Code</button>
+    </div>
+
+    <p id="errorMessage" class="error"></p>
+
+    <label style="display:block; margin-top: 1rem;">Output:</label>
+    <textarea id="textOutput" readonly></textarea>
+
+    <!-- Links to your external JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>
